@@ -1,0 +1,15 @@
+<aside>
+    <span class="logo">
+        <img src="/assets/app-logo-icon.svg" width="50" height="50" alt="logo-icon"/>
+        <img src="/assets/app-logo-text.svg" width="200" height="50" alt="logo-text"/>
+    </span>
+
+    <hr>
+
+    <div>
+        <panel-selection-radio
+            [radioGroup]="radioGroup"
+            (radioValueChange)="panelIndex($event)"
+        ></panel-selection-radio>
+    </div>
+</aside>

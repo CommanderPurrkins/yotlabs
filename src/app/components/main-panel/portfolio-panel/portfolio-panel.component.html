@@ -1,0 +1,21 @@
+<div>
+    <div class="portfolio-layout">
+        <section class="portfolio-panel">
+            <div class="portfolio-chart-wrapper">
+                <div echarts [options]="option" [autoResize]="true" class="portfolio-chart"></div>
+            </div>
+        </section>
+
+        <section class="balance-panel">
+            <h2>Portfolio balance</h2>
+            <div class="portfolio-list">
+                <portfolio-stock-info></portfolio-stock-info>
+            </div>
+        </section>
+
+    </div>
+
+    <section>
+        Portfolio info
+    </section>
+</div>

@@ -1,0 +1,14 @@
+{
+    "stocks": 
+    [
+        { "ticker": "ASME" , "amount": "0,124977", "invested": "152,01"}
+    ],
+    "ETFs": 
+    [
+        { "ticker": "" , "amount": "", "invested": ""}
+    ],
+    "crypto": 
+    [
+        { "ticker": "" , "amount": "", "invested": ""}
+    ]
+}

@@ -1,0 +1,25 @@
+<div class="search-bar">
+    <img src="/assets/icons/search.svg" class="search-icon" alt="search-icon" aria-hidden="true"/>
+
+    <input
+        id="query"
+        class="search-input"
+        type="search"
+        placeholder="Search..."
+        name="searchbar"
+        autocomplete="off"
+        (keydown.enter)="searchValue.set($any($event.target).value)"
+    />
+</div>
+
+<section>
+    <div class="mini-chart-carousel">
+        <market-mini-chart ticket="GOOGL"></market-mini-chart>
+        <market-mini-chart ticket="MSFT"></market-mini-chart>
+        <market-mini-chart ticket="ASML"></market-mini-chart>
+        <market-mini-chart ticket="TSMC"></market-mini-chart>
+        <market-mini-chart ticket="META"></market-mini-chart>
+    </div>
+</section>
+
+<market-symbol [ticket]="searchValue()"></market-symbol>

@@ -1,0 +1,29 @@
+<div class="panel-selector-wrapper">
+    @for (radio of radioGroup; track $index; let r = $index) 
+    {
+        <div class="panel-selector-radio-container">
+            <h5>{{ radio.groupName }}</h5>
+
+            <div class="panel-selector-radio">
+                @for (item of radio.radioItems; track $index; let i = $index) 
+                {
+                    <input
+                        type="radio"
+                        [id]="radio.groupName + '-value-' + i"
+                        name="global-radio"
+                        [checked]="radioValue().group === r && radioValue().item === i"
+                        (change)="radioValue.set({ group: r, item: i })"
+                    />
+                    <label [for]="radio.groupName + '-value-' + i">
+                        <span>
+                            <img [src]="item.url" width="25" height="25" alt="radio-icon"/>
+                            <p>{{ item.title }}</p>
+                        </span>
+                    </label>
+                }
+            </div>
+        </div>
+    }
+
+    <div class="selector-slider"></div>
+</div>

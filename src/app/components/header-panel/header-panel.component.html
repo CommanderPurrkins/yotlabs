@@ -1,0 +1,16 @@
+<header>
+    <button
+        class="aside-panel-button"
+        (click)="changeAsideState()"
+        [style.--aside-panel-button-img]="asideEnabled() ? ' var(--aside-panel-button-closed-img-url)' : 'var(--aside-panel-button-open-img-url)'"
+    ></button>
+
+    <div class="panel-info">
+        <img [src]="panelIcon" width="25" height="25" alt="panel-icon"/>
+        <h3>{{ panelName }}</h3>
+    </div>
+
+    <div>
+        <h1>Hiii</h1>
+    </div>
+</header>

@@ -1,0 +1,43 @@
+header
+{
+  padding: 1rem;
+  
+  display: flex;
+
+  align-items: center;    
+  justify-content: space-between;
+}
+
+.panel-info
+{
+  display: flex;
+
+  gap: 1rem;
+}
+
+.aside-panel-button
+{
+  background-image: var(--aside-panel-button-img);
+
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain; 
+  background-color: transparent; 
+    
+  border: none;
+  cursor: pointer;
+
+  width: 1.5rem; 
+  height: 1.5rem;
+}
+
+.aside-panel-button:hover
+{
+  transform: scale(1.05);
+  filter: contrast(200%) drop-shadow(0.25rem 0.25rem 0.1rem black);
+}
+
+.aside-panel-button:active
+{
+  transform: scale(0.95);
+}

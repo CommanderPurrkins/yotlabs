@@ -1,0 +1,7 @@
+main
+{
+    padding: 2rem;
+
+    overflow-y: scroll;
+    max-height: 92.5%;
+}
